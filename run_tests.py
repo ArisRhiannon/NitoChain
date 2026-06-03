@@ -85,4 +85,6 @@ if __name__ == "__main__":
     test_deploy_and_call_contract()
     test_verify_by_replay_and_tamper()
     test_persistence_roundtrip()
+    import test_earn
+    test_earn.run()
     print("\nAll NitoChain tests passed.")
